@@ -1,10 +1,15 @@
-function Skills({ list }) {
+function Skills({ skills = [] }) {
   return (
-    <section id="skills">
-      <h2>Навички</h2>
-      <ul>
-        {list.map((skill) => (
-          <li key={skill}>{skill}</li>
+    <section className="bg-white rounded-2xl shadow-md p-6 transition hover:-translate-y-1 hover:shadow-xl">
+      <h2 className="text-2xl font-bold text-violet-800 mb-4">Навички</h2>
+      <ul className="flex flex-wrap gap-2">
+        {skills.map((skill) => (
+          <li
+            key={skill}
+            className="px-3 py-1 rounded-lg bg-violet-100 text-violet-800 font-medium transition hover:bg-violet-600 hover:text-white hover:scale-105 cursor-default"
+          >
+            {skill}
+          </li>
         ))}
       </ul>
     </section>

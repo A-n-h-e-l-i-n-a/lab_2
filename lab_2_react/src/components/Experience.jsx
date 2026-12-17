@@ -1,29 +1,22 @@
 function Experience() {
+  const projects = [
+    { title: 'Вебрезюме на HTML та React', text: 'Семантична розмітка, компоненти React, Vite, Git і GitHub.' },
+    { title: 'REST API на Python', text: 'Застосунок на FastAPI з базою даних SQLite.' },
+    { title: 'Інформаційна система аеропорту', text: 'Проєктування та створення бази даних у MySQL.' },
+  ];
+
   return (
-    <section id="experience">
-      <h2>Досвід роботи</h2>
-      <p>
-        Офіційного досвіду роботи поки немає. Зараз я здобуваю освіту за
-        спеціальністю «Кібербезпека» і набуваю практичних навичок через
-        навчальні проєкти.
-      </p>
-
-      <article>
-        <h3>Навчальні проєкти</h3>
-        <ul>
-          <li>Створення персонального резюме за допомогою HTML (лабораторна робота з вебпрограмування)</li>
-          <li>Перенесення резюме на React із використанням компонентів і props</li>
-          <li>Робота з системою контролю версій Git та публікація проєктів на GitHub</li>
-        </ul>
-      </article>
-
-      <article>
-        <h3>Що хочу розвивати далі</h3>
-        <ul>
-          <li>Пошук стажування або практики у сфері інформаційної безпеки</li>
-          <li>Участь у студентських CTF-змаганнях</li>
-        </ul>
-      </article>
+    <section className="bg-white rounded-2xl shadow-md p-6 transition hover:-translate-y-1 hover:shadow-xl">
+      <h2 className="text-2xl font-bold text-violet-800 mb-1">Досвід роботи</h2>
+      <p className="text-sm text-slate-500 mb-4">Навчальні проєкти</p>
+      <div className="flex flex-col gap-3">
+        {projects.map((p) => (
+          <article key={p.title} className="border-l-4 border-fuchsia-400 pl-4 py-1 hover:bg-fuchsia-50 rounded-r-lg">
+            <h3 className="font-semibold text-slate-800">{p.title}</h3>
+            <p className="text-slate-600 text-sm">{p.text}</p>
+          </article>
+        ))}
+      </div>
     </section>
   );
 }

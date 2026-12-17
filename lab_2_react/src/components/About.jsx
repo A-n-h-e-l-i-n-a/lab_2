@@ -1,12 +1,14 @@
 function About() {
   return (
-    <section id="about">
-      <h2>Про мене</h2>
-      <p>
-        Я студентка 2 курсу спеціальності «Кібербезпека». Цікавлюся захистом
-        інформації та вебтехнологіями. Прагну опанувати основи мережевої
-        безпеки та отримати перший практичний досвід у цій сфері.
+    <section className="md:col-span-2 bg-white rounded-2xl shadow-md p-6 border-l-8 border-violet-500 transition hover:shadow-xl">
+      <h2 className="text-2xl font-bold text-violet-800 mb-3">Про мене</h2>
+      <p className="text-slate-600 leading-relaxed">
+        Навчаюся в інституті ІКТА на кафедрі захисту інформації. Цікавлюся
+        кібербезпекою та веброзробкою, вивчаю HTML, CSS, React, Python і бази даних.
       </p>
+      <span className="inline-block mt-4 px-4 py-1 rounded-full bg-violet-100 text-violet-700 text-sm font-semibold">
+        Шукаю практику
+      </span>
     </section>
   );
 }

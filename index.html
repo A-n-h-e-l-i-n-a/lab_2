@@ -1,81 +1,107 @@
 <!DOCTYPE html>
 <html lang="uk">
-
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Резюме студентки спеціальності Кібербезпека">
-    <title>CV — Демура Ангеліна</title>
-</head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Резюме — Ангеліна Демура</title>
 
+  <!-- СПОСІБ 1: ЗОВНІШНІЙ CSS (external) — основна частина стилів -->
+  <link rel="stylesheet" href="styles.css">
+
+  <!-- СПОСІБ 2: ВНУТРІШНІЙ CSS (internal) — блок <style> у <head> -->
+  <style>
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background-color: #ede9fe;
+      color: #5b21b6;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+  </style>
+</head>
 <body>
 
-    <header>
-        <h1>Демура Ангеліна Дмитрівна</h1>
-        <p>Студентка 2 курсу, спеціальність «Кібербезпека»</p>
-    </header>
+  <header id="top" class="site-header">
+    <h1>Ангеліна Демура</h1>
+    <p class="subtitle">Студентка кафедри захисту інформації, НУ «Львівська політехніка»</p>
+    <nav class="nav">
+      <a href="#about">Про мене</a>
+      <a href="#experience">Досвід</a>
+      <a href="#education">Освіта</a>
+      <a href="#skills">Навички</a>
+      <a href="#contacts">Контакти</a>
+    </nav>
+  </header>
 
-    <main>
+  <main class="layout">
 
-        <section id="about">
-            <h2>Про мене</h2>
-            <p>Я студентка 2 курсу спеціальності «Кібербезпека». Цікавлюся захистом інформації та вебтехнологіями.
-                Прагну опанувати основи мережевої безпеки та отримати перший практичний досвід у цій сфері.</p>
-        </section>
+    <section id="about" class="card card--wide">
+      <h2>Про мене</h2>
+      <!-- СПОСІБ 3: ВБУДОВАНИЙ CSS (inline) — атрибут style -->
+      <p style="color: #6b21a8; font-style: italic;">
+        Цікавлюся кібербезпекою та веброзробкою.
+      </p>
+      <p>
+        Навчаюся в інституті ІКТА на кафедрі захисту інформації. Вивчаю HTML, CSS,
+        React, Python та бази даних, люблю розбиратися, як усе працює зсередини.
+      </p>
+      <span class="badge">Шукаю практику</span>
+    </section>
 
-        <section id="experience">
-            <h2>Досвід роботи</h2>
-            <p>Офіційного досвіду роботи поки немає. Зараз я здобуваю освіту за спеціальністю «Кібербезпека» і набуваю
-                практичних навичок через навчальні проєкти.</p>
+    <section id="experience" class="card">
+      <h2>Досвід роботи</h2>
+      <p class="note">Офіційного досвіду поки немає, тому наводжу навчальні проєкти.</p>
+      <article class="project">
+        <h3>Вебрезюме на HTML та React</h3>
+        <p>Семантична розмітка, компоненти React, Vite, Git і GitHub.</p>
+      </article>
+      <article class="project">
+        <h3>REST API на Python</h3>
+        <p>Застосунок на FastAPI з базою даних SQLite.</p>
+      </article>
+      <article class="project">
+        <h3>Інформаційна система аеропорту</h3>
+        <p>Проєктування та створення бази даних у MySQL.</p>
+      </article>
+    </section>
 
-            <article>
-                <h3>Навчальні проєкти</h3>
-                <ul>
-                    <li>Створення персонального резюме за допомогою HTML (лабораторна робота з вебпрограмування)</li>
-                    <li>Перенесення резюме на React із використанням компонентів і props</li>
-                    <li>Робота з системою контролю версій Git та публікація проєктів на GitHub</li>
-                </ul>
-            </article>
+    <section id="education" class="card">
+      <h2>Освіта</h2>
+      <article class="project">
+        <h3>НУ «Львівська політехніка»</h3>
+        <p>Інститут ІКТА, кафедра захисту інформації.</p>
+        <p>Бакалаврат, навчаюся зараз.</p>
+      </article>
+    </section>
 
-            <article>
-                <h3>Що хочу розвивати далі</h3>
-                <ul>
-                    <li>Пошук стажування або практики у сфері інформаційної безпеки</li>
-                    <li>Участь у студентських CTF-змаганнях</li>
-                </ul>
-            </article>
-        </section>
+    <section id="skills" class="card">
+      <h2>Навички</h2>
+      <ul class="skills-list">
+        <li>HTML5</li>
+        <li>CSS3</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Git та GitHub</li>
+        <li>Python</li>
+        <li>MySQL</li>
+      </ul>
+    </section>
 
-        <section id="education">
-            <h2>Освіта</h2>
-            <ul>
-                <li>Національний університет «Львівська політехніка» — Кібербезпека, 2025–2029</li>
-            </ul>
-        </section>
+    <section id="contacts" class="card">
+      <h2>Контакти</h2>
+      <ul class="contacts-list">
+        <li>Email: <a href="mailto:anhelina.demura.kb.2025@lpnu.ua">anhelina.demura.kb.2025@lpnu.ua</a></li>
+        <li>GitHub: <a href="https://github.com/A-n-h-e-l-i-n-a" target="_blank">A-n-h-e-l-i-n-a</a></li>
+      </ul>
+    </section>
 
-        <section id="skills">
-            <h2>Навички</h2>
-            <ul>
-                <li>HTML</li>
-                <li>Git</li>
-                <li>Основи мережевої безпеки</li>
-            </ul>
-        </section>
+  </main>
 
-        <section id="contacts">
-            <h2>Контакти</h2>
-            <ul>
-                <li>Email: <a href="mailto:anhelina.demura.kb.2025@lpnu.ua">anhelina.demura.kb.2025@lpnu.ua</a></li>
-                <li>GitHub: <a href="https://github.com/A-n-h-e-l-i-n-a" target="_blank" rel="noopener noreferrer">github.com/A-n-h-e-l-i-n-a</a></li>
-            </ul>
-        </section>
-
-    </main>
-
-    <footer>
-        <p>&copy; 2026 Демура Ангеліна</p>
-    </footer>
+  <footer class="site-footer">
+    <p>© 2026 Ангеліна Демура · <a href="#top">Нагору ↑</a></p>
+  </footer>
 
 </body>
-
 </html>
