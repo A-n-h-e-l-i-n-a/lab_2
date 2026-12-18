@@ -200,3 +200,159 @@ a:focus-visible {
     align-items: center;
   }
 }
+
+/* =========================================================
+   ЛАБОРАТОРНА РОБОТА №4 — нові стилі
+   ========================================================= */
+
+/* Кнопка перемикання теми */
+.theme-btn {
+  margin-top: 16px;
+  padding: 8px 18px;
+  border: none;
+  border-radius: 999px;
+  background-color: #ffffff;
+  color: #4c1d95;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* Відгуки */
+.reviews-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+}
+
+.review {
+  padding: 16px;
+  border: 1px solid #ddd6fe;
+  border-radius: 10px;
+  background-color: #f5f3ff;
+}
+
+.review-email {
+  color: #7c3aed;
+  font-size: 0.85rem;
+}
+
+/* Інформація з localStorage у футері */
+.storage-info {
+  max-width: 1000px;
+  margin: 12px auto 0;
+  text-align: left;
+  font-size: 0.85rem;
+  word-break: break-all;
+}
+
+.storage-info ul {
+  margin: 0;
+  padding-left: 20px;
+}
+
+/* Модальне вікно */
+.modal-overlay {
+  display: none;              /* спочатку приховане */
+  position: fixed;
+  inset: 0;
+  background-color: rgba(0, 0, 0, 0.6);
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+}
+
+.modal-overlay.open {
+  display: flex;              /* показуємо, коли є клас open */
+}
+
+.modal {
+  position: relative;
+  width: 90%;
+  max-width: 420px;
+  padding: 24px;
+  border-radius: 12px;
+  background-color: #ffffff;
+}
+
+.modal-close {
+  position: absolute;
+  top: 10px;
+  right: 12px;
+  border: none;
+  background: none;
+  color: inherit;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.feedback-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.feedback-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-weight: 600;
+}
+
+.feedback-form input,
+.feedback-form textarea {
+  padding: 8px;
+  border: 1px solid #c4b5fd;
+  border-radius: 8px;
+  font: inherit;
+}
+
+.submit-btn {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  background-color: #7c3aed;
+  color: #ffffff;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* НІЧНА ТЕМА: усі правила діють, коли на <body> є клас dark */
+body.dark {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}
+
+body.dark .card,
+body.dark .modal {
+  background-color: #1e293b;
+  border-color: #334155;
+  color: #e2e8f0;
+}
+
+body.dark h2 {
+  color: #c4b5fd;
+}
+
+body.dark a {
+  color: #c4b5fd;
+}
+
+body.dark .review,
+body.dark .skills-list li {
+  background-color: #312e81;
+  border-color: #4c1d95;
+}
+
+body.dark .note {
+  color: #94a3b8;
+}
+
+body.dark .site-header {
+  background: linear-gradient(135deg, #1e1b4b, #4c1d95);
+}
+
+body.dark .feedback-form input,
+body.dark .feedback-form textarea {
+  background-color: #0f172a;
+  color: #e2e8f0;
+}

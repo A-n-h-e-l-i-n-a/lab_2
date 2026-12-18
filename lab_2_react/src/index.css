@@ -1,1 +1,4 @@
 @import "tailwindcss";
+
+/* ЛР4: клас dark вмикає варіант dark: у Tailwind (ручне керування темою) */
+@custom-variant dark (&:where(.dark, .dark *));
